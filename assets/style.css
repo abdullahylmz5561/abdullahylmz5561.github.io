@@ -194,3 +194,8 @@ dialog.lb img{width:100%;height:auto;max-height:90vh;object-fit:contain;border-r
 .pill b i{font-style:normal;color:var(--orange)}
 .blurb{width:min(640px,88vw);margin:clamp(14px,2vw,26px) auto 0;text-align:center;color:var(--soft);font-size:clamp(16px,1.6vw,19px)}
 @media (prefers-reduced-motion:reduce){.mtrack{animation:none}}
+
+.social{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-start;margin:22px 0 8px}
+.social a{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:999px;border:2px solid rgba(255,255,255,.55);transition:background .2s}
+.social a:hover,.social a:focus-visible{background:rgba(255,255,255,.16)}
+.social svg{width:22px;height:22px;flex:none}
