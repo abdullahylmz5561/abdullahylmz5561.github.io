@@ -177,3 +177,20 @@ dialog.lb img{width:100%;height:auto;max-height:90vh;object-fit:contain;border-r
 .sc .carbox{display:flex;align-items:center;justify-content:center;background-size:cover;background-position:center;position:relative;overflow:hidden}
 .sc .carbox::before{content:"";position:absolute;inset:0;backdrop-filter:blur(26px) brightness(.7);background:rgba(40,10,110,.35)}
 .sc .carbox img{position:relative;height:78%;width:auto;aspect-ratio:1;border-radius:26px;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+
+/* yeni açılış: kayan kapaklar */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.strip-hero{padding:clamp(18px,3vw,36px) 0 clamp(28px,4vw,48px);overflow:hidden}
+.marquee{position:relative;padding:clamp(18px,3vw,34px) 0;display:grid;gap:clamp(10px,1.6vw,18px)}
+.mrow{transform:rotate(-3deg) scale(1.06);overflow:hidden;padding:6px 0}
+.mrow+.mrow{transform:rotate(-3deg) scale(1.06) translateX(0)}
+.mtrack{display:flex;gap:clamp(10px,1.6vw,18px);width:max-content;animation:mq 60s linear infinite}
+.mrow.r .mtrack{animation-direction:reverse;animation-duration:70s}
+.mtrack img{width:clamp(220px,32vw,420px);height:auto;aspect-ratio:1024/500;object-fit:cover;border-radius:clamp(16px,2vw,26px);box-shadow:0 18px 34px -18px rgba(11,37,69,.5);flex:none}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(calc(-50% - clamp(5px,.8vw,9px)))}}
+.pill{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;background:#fff;border-radius:999px;padding:clamp(10px,1.6vw,18px) clamp(20px,3.2vw,40px);box-shadow:0 24px 50px -12px rgba(11,37,69,.5);display:flex;align-items:center;gap:clamp(8px,1.2vw,14px)}
+.pill img{width:clamp(34px,5vw,62px);height:auto}
+.pill b{font-family:var(--display);font-weight:800;font-size:clamp(24px,3.6vw,44px);color:var(--blue-deep);letter-spacing:.02em}
+.pill b i{font-style:normal;color:var(--orange)}
+.blurb{width:min(640px,88vw);margin:clamp(14px,2vw,26px) auto 0;text-align:center;color:var(--soft);font-size:clamp(16px,1.6vw,19px)}
+@media (prefers-reduced-motion:reduce){.mtrack{animation:none}}
