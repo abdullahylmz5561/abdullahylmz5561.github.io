@@ -28,6 +28,7 @@
 <section class="ghero terses"><div class="wrap">
   <div>
     <p class="crumb"><a href="/">Creova</a> / Ters Ses</p>
+    <img class="picon" src="/assets/img/terses-icon.webp" alt="Ters Ses ikonu" width="84" height="84">
     <h1>Ters Ses</h1>
     <p class="sub">Tersten dinle, taklit et, tahmin et.</p>
     <p class="t">Arkadaşına bir şey söylet, sesi tersten dinle ve taklit et. Sonra kendi kaydını tersten dinleyip ne dediğini tahmin et. Roller değişir.</p>
@@ -70,6 +71,12 @@
   <p style="margin-top:22px;color:var(--soft)">Oyun ücretsiz indirilir ve reklam içerir. Tek seferlik Premium satın alımı reklamları kaldırır, Eğlence modunu ve Orta, Zor, Karışık kelime seviyelerini açar.</p>
 </div></section>
 
+<section class="sec"><div class="wrap">
+  <h2>Oyundan görüntüler</h2>
+  <p class="lede">Büyütmek için bir ekrana dokun.</p>
+  <div class="strip" role="list"><button type="button" data-full="/assets/img/terses-ss-dinle.webp" aria-label="Tersten dinle ekran görüntüsünü büyüt"><img src="/assets/img/terses-ss-dinle.webp" alt="Ters Ses ekran görüntüsü: Tersten dinle. Kaydı tersten dinle" width="540" height="960" loading="lazy"></button><button type="button" data-full="/assets/img/terses-ss-adim.webp" aria-label="Dört adım ekran görüntüsünü büyüt"><img src="/assets/img/terses-ss-adim.webp" alt="Ters Ses ekran görüntüsü: Dört adım. Söylet, dinle, taklit et, tahmin et" width="540" height="960" loading="lazy"></button><button type="button" data-full="/assets/img/terses-ss-mod.webp" aria-label="Modunu seç ekran görüntüsünü büyüt"><img src="/assets/img/terses-ss-mod.webp" alt="Ters Ses ekran görüntüsü: Modunu seç. Normal, Maç ve Eğlence" width="540" height="960" loading="lazy"></button><button type="button" data-full="/assets/img/terses-ss-mac.webp" aria-label="Maç modu ekran görüntüsünü büyüt"><img src="/assets/img/terses-ss-mac.webp" alt="Ters Ses ekran görüntüsü: Maç modu. Hedef skora ulaşan kazanır" width="540" height="960" loading="lazy"></button><button type="button" data-full="/assets/img/terses-ss-eglence.webp" aria-label="Eğlence modu ekran görüntüsünü büyüt"><img src="/assets/img/terses-ss-eglence.webp" alt="Ters Ses ekran görüntüsü: Eğlence modu. Kelime önerileri ve ses filtreleri" width="540" height="960" loading="lazy"></button><button type="button" data-full="/assets/img/terses-ss-meydan.webp" aria-label="Meydan oku ekran görüntüsünü büyüt"><img src="/assets/img/terses-ss-meydan.webp" alt="Ters Ses ekran görüntüsü: Meydan oku. Arkadaşına meydan oku" width="540" height="960" loading="lazy"></button></div>
+</div></section>
+
 <section class="sec" id="video"><div class="wrap">
   <h2>Tanıtım videosu</h2>
   <p class="lede">20 saniyede Ters Ses.</p>
@@ -78,6 +85,12 @@
   <p style="margin-top:28px"><a class="back" href="/">← Tüm oyunlar</a> &nbsp; <a class="back" href="/ters-ses/gizlilik/">Gizlilik politikası</a></p>
 </div></section>
 </main>
+<dialog class="lb" id="lb"><img alt="" src=""></dialog>
+<script>
+(function(){var d=document.getElementById('lb'),im=d.querySelector('img');
+document.querySelectorAll('.strip button').forEach(function(b){b.addEventListener('click',function(){im.src=b.dataset.full;im.alt=b.querySelector('img').alt;d.showModal();});});
+d.addEventListener('click',function(){d.close();});})();
+</script>
 <script>
 (function(){
   var N=44,wave=document.getElementById('wave'),seed=7;
