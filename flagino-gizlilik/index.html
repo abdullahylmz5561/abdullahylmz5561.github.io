@@ -37,14 +37,17 @@
 <section class="sec"><div class="wrap">
   <section class="policy flagino" id="tr"><h2 class="ptitle">Gizlilik Politikası</h2>
     
-    <p class="upd">Son güncelleme: 28 Kasım 2026</p>
+    <p class="upd">Son güncelleme: 15 Aralık 2026</p>
     <p>Bu politika, Android için geliştirilen <strong>Flagino</strong> (paket adı: <code>com.creova.flagino</code>) bayrak tahmin oyununun hangi bilgileri nasıl kullandığını açıklar. Flagino'yu kullanarak bu politikayı kabul etmiş olursun.</p>
 
     <h2>1. Cihazında saklanan bilgiler</h2>
-    <p>Oyun ilerlemen (XP, seviye, koleksiyon, istatistikler, ayarlar, takma adın, seçtiğin avatar, kalan can ve pas sayısı) yalnızca cihazında, uygulamanın yerel depolama alanında tutulur. Bu bilgiler bize gönderilmez. Uygulamayı kaldırdığında silinir.</p>
+    <p>Oyun ilerlemen (XP, seviye, koleksiyon, istatistikler, ayarlar, takma adın, seçtiğin avatar, kalan can ve pas sayısı) cihazında, uygulamanın yerel depolama alanında tutulur ve uygulamayı kaldırdığında cihazından silinir. Bu bilgilerden takma adın ve avatarın, yalnızca düello oynarken 2. maddede anlatıldığı şekilde paylaşılır. Jeton ve eşya bilgilerin ayrıca çevrimiçi yedeklenir (2. madde).</p>
 
-    <h2>2. Düello modu (Firebase)</h2>
-    <p>Düello için Google Firebase kullanılır. Düelloya girdiğinde, Firebase Authentication ile <strong>anonim bir kimlik</strong> oluşturulur (ad, e-posta veya telefon numarası istenmez). Oda boyunca şu bilgiler Firebase Realtime Database'e yazılır: oda kodu, takma adın, avatarın, Premium durumun ve oyundaki tur verileri. Oda verileri yalnızca düello süresince gereklidir ve düello bittikten kısa süre sonra silinir. Bu bilgilerle seni tanımlamaya çalışmayız. Firebase'in kendi gizlilik uygulamaları için: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+    <h2>2. Çevrimiçi özellikler (Firebase)</h2>
+    <p>Çevrimiçi özellikler için Google Firebase kullanılır. Uygulamayı internet bağlantısıyla açtığında, Firebase Authentication ile <strong>anonim bir kimlik</strong> oluşturulur (ad, e-posta veya telefon numarası istenmez). Bu bilgilerle seni tanımlamaya çalışmayız.</p>
+    <p><strong>Jeton ve eşya yedeği:</strong> Jeton sayın, eşya stoğun, aldığın görünümler ve son güncelleme zamanı, anonim kimliğinle birlikte Firebase Realtime Database'de yedeklenir. Bu yedek, uygulamayı kaldırdığında otomatik olarak silinmez; silme talebi için 7. maddeye bakabilirsin.</p>
+    <p><strong>Düello:</strong> Oda boyunca şu bilgiler Firebase Realtime Database'e yazılır: oda kodu, anonim kimliğin, takma adın, avatarın, Premium durumun ve oyundaki tur verileri. Takma adın ve avatarın odadaki diğer oyunculara görünür. Oda verileri yalnızca düello süresince gereklidir ve düello normal şekilde bittiğinde kısa süre sonra silinir; bağlantı koparsa daha uzun süre kalabilir.</p>
+    <p>Firebase'in kendi gizlilik uygulamaları için: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
     <h2>3. Reklamlar (Google AdMob)</h2>
     <p>Flagino, ücretsiz sürümde Google AdMob aracılığıyla ödüllü reklamlar gösterir. AdMob; reklam kimliğini, cihaz ve uygulama bilgilerini, yaklaşık konumu (IP adresinden) ve reklam etkileşimlerini toplayabilir. Avrupa Ekonomik Alanı ve Birleşik Krallık'taki kullanıcılara Google'ın onay (UMP) formu gösterilir ve tercihin buna göre uygulanır. Reklam kimliğini cihazının ayarlarından sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsin. Ayrıntılar: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
@@ -63,7 +66,7 @@
     <p>Flagino, 13 yaşın altındaki çocuklara yönelik değildir ve bilerek onlardan kişisel bilgi toplamaz.</p>
 
     <h2>7. Verilerini silme</h2>
-    <p>Yerel verilerini uygulamayı kaldırarak silebilirsin. Düello odası verileri kısa süre içinde otomatik silinir. Başka bir talebin için aşağıdaki adrese yazabilirsin.</p>
+    <p>Cihazındaki verileri uygulamayı kaldırarak silebilirsin. Çevrimiçi jeton ve eşya yedeğinin ya da kalan düello verilerinin silinmesi için aşağıdaki adrese yazabilirsin. Yedek adına veya e-postana bağlı olmadığı için, kaydını bulabilmek amacıyla senden ek bilgi (örneğin jeton sayın) isteyebiliriz.</p>
 
     <h2>8. Değişiklikler</h2>
     <p>Bu politika zaman zaman güncellenebilir. Güncel sürüm bu sayfada yayınlanır.</p>
@@ -73,14 +76,17 @@
   </section>
   <section class="policy flagino" id="en"><h2 class="ptitle">Privacy Policy</h2>
     
-    <p class="upd">Last updated: 28 November 2026</p>
+    <p class="upd">Last updated: 15 December 2026</p>
     <p>This policy explains what information the Android flag-guessing game <strong>Flagino</strong> (package name: <code>com.creova.flagino</code>) uses and how. By using Flagino you agree to this policy.</p>
 
     <h2>1. Information stored on your device</h2>
-    <p>Your game progress (XP, level, collection, statistics, settings, nickname, chosen avatar, remaining lives and passes) is stored only on your device, in the app's local storage. It is not sent to us. It is deleted when you uninstall the app.</p>
+    <p>Your game progress (XP, level, collection, statistics, settings, nickname, chosen avatar, remaining lives and passes) is stored on your device, in the app's local storage, and is deleted from your device when you uninstall the app. Of this information, your nickname and avatar are shared only while you play a duel, as described in section 2. Your coins and items are also backed up online (section 2).</p>
 
-    <h2>2. Duel mode (Firebase)</h2>
-    <p>Duel mode uses Google Firebase. When you enter a duel, an <strong>anonymous identifier</strong> is created with Firebase Authentication (no name, email or phone number is requested). During a room, the following is written to Firebase Realtime Database: the room code, your nickname, your avatar, your Premium status and the round data. Room data is needed only for the duration of the duel and is deleted shortly after the duel ends. We do not try to identify you from this data. Firebase's own privacy practices: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+    <h2>2. Online features (Firebase)</h2>
+    <p>Online features use Google Firebase. When you open the app with an internet connection, an <strong>anonymous identifier</strong> is created with Firebase Authentication (no name, email or phone number is requested). We do not try to identify you from this data.</p>
+    <p><strong>Coin and item backup:</strong> Your coin balance, item stock, the looks you have bought and the time of the last update are backed up in Firebase Realtime Database together with your anonymous identifier. This backup is not deleted automatically when you uninstall the app; see section 7 to request deletion.</p>
+    <p><strong>Duels:</strong> During a room, the following is written to Firebase Realtime Database: the room code, your anonymous identifier, your nickname, your avatar, your Premium status and the round data. Your nickname and avatar are visible to the other players in the room. Room data is needed only for the duration of the duel and is deleted shortly after the duel ends normally; if the connection is lost, it may remain longer.</p>
+    <p>Firebase's own privacy practices: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
     <h2>3. Ads (Google AdMob)</h2>
     <p>In the free version, Flagino shows rewarded ads through Google AdMob. AdMob may collect your advertising ID, device and app information, approximate location (from IP address) and ad interactions. Users in the European Economic Area and the United Kingdom are shown Google's consent form (UMP) and their choice is applied. You can reset your advertising ID or opt out of personalized ads in your device settings. Details: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</p>
@@ -99,7 +105,7 @@
     <p>Flagino is not directed to children under 13 and does not knowingly collect personal information from them.</p>
 
     <h2>7. Deleting your data</h2>
-    <p>You can delete your local data by uninstalling the app. Duel room data is deleted automatically shortly after the duel. For any other request, write to the address below.</p>
+    <p>You can delete the data on your device by uninstalling the app. To request deletion of your online coin and item backup or any remaining duel data, write to the address below. Because the backup is not linked to your name or email, we may ask you for additional information (for example, your coin balance) to find your record.</p>
 
     <h2>8. Changes</h2>
     <p>This policy may be updated from time to time. The current version is published on this page.</p>
