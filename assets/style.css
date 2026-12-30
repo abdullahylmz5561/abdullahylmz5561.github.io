@@ -199,3 +199,14 @@ dialog.lb img{width:100%;height:auto;max-height:90vh;object-fit:contain;border-r
 .social a{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:999px;border:2px solid rgba(255,255,255,.55);transition:background .2s}
 .social a:hover,.social a:focus-visible{background:rgba(255,255,255,.16)}
 .social svg{width:22px;height:22px;flex:none}
+
+/* Looppix */
+.sec[id]{scroll-margin-top:44px}
+@media (max-width:480px){.sec[id]{scroll-margin-top:86px}}
+.ghero.looppix{background:linear-gradient(150deg,#8E1456,#D9381E 80%)}
+.yakinda{display:inline-flex;align-items:center;font-weight:700;font-size:16px}
+.video.genis{max-width:920px}
+.video.genis .v-dik{display:none}
+@media (max-width:640px){.video.genis{max-width:340px}.video.genis .v-yatay{display:none}.video.genis .v-dik{display:block}}
+.gcard.looppix{background:linear-gradient(135deg,#8E1456 0%,#D9381E 100%)}
+@media (max-width:480px){.top nav{gap:11px}.top nav a{font-size:14px}}
